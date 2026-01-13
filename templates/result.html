@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hasil Perhitungan M/M/2</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="card">
+    <h2>Hasil Perhitungan</h2>
+
+    <div class="result-box">
+        Laju Kedatangan (λ): <span>{{ lamda }}</span> pelanggan/menit
+    </div>
+
+    <div class="result-box">
+        Laju Pelayanan (μ): <span>{{ mu }}</span> pelanggan/menit
+    </div>
+
+    <div class="result-box">
+        Pemanfaatan Pelayan (ρ): <span>{{ rho }}</span>
+    </div>
+
+    <div class="result-box">
+        Waktu Rata-rata dalam Sistem (W): <span>{{ W }}</span> menit
+    </div>
+
+    <div class="result-box">
+        Waktu Rata-rata dalam Antrian (Wq): <span>{{ Wq }}</span> menit
+    </div>
+
+    <div class="back-link">
+        <a href="/">← Kembali ke Input</a>
+    </div>
+</div>
+
+</body>
+</html>
